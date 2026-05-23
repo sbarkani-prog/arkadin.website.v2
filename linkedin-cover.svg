@@ -1,0 +1,111 @@
+<svg width="1584" height="396" viewBox="0 0 1584 396" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient principal bleu → violet -->
+    <linearGradient id="gradMain" x1="0" y1="0" x2="1584" y2="396" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <!-- Gradient vertical pour hélice -->
+    <linearGradient id="gradHelix" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <!-- Gradient texte ARKADIN -->
+    <linearGradient id="gradText" x1="0" y1="0" x2="400" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <!-- Flou pour les formes déco -->
+    <filter id="blur1"><feGaussianBlur stdDeviation="60"/></filter>
+    <filter id="blur2"><feGaussianBlur stdDeviation="40"/></filter>
+  </defs>
+
+  <!-- Fond blanc -->
+  <rect width="1584" height="396" fill="#ffffff"/>
+
+  <!-- Formes décoratives floues (inspirées du hero) -->
+  <circle cx="1400" cy="-60" r="300" fill="#2563eb" opacity="0.06" filter="url(#blur1)"/>
+  <circle cx="1500" cy="420" r="250" fill="#8b5cf6" opacity="0.07" filter="url(#blur1)"/>
+  <circle cx="200" cy="450" r="280" fill="#2563eb" opacity="0.05" filter="url(#blur1)"/>
+  <circle cx="-80" cy="100" r="200" fill="#8b5cf6" opacity="0.06" filter="url(#blur2)"/>
+
+  <!-- Grille de points (ambiance tech) -->
+  <g opacity="0.04">
+    <pattern id="dots" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#2563eb"/>
+    </pattern>
+    <rect width="1584" height="396" fill="url(#dots)"/>
+  </g>
+
+  <!-- Barre accent gauche -->
+  <rect x="80" y="100" width="4" height="196" rx="2" fill="url(#gradMain)"/>
+
+  <!-- ═══ LOGO : Hélice ADN ═══ -->
+  <g transform="translate(112, 118) scale(3.2)">
+    <defs>
+      <linearGradient id="gHelixCover" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#2563eb"/>
+        <stop offset="100%" stop-color="#8b5cf6"/>
+      </linearGradient>
+    </defs>
+    <path d="M3 2 C9 7, 9 13, 3 18 C9 23, 9 29, 3 34" stroke="url(#gHelixCover)" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <path d="M15 2 C9 7, 9 13, 15 18 C9 23, 9 29, 15 34" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <line x1="3" y1="7"  x2="15" y2="7"  stroke="url(#gHelixCover)" stroke-width="1.4" stroke-linecap="round" opacity="0.8"/>
+    <line x1="3" y1="13" x2="15" y2="13" stroke="url(#gHelixCover)" stroke-width="1.4" stroke-linecap="round" opacity="0.5"/>
+    <line x1="3" y1="18" x2="15" y2="18" stroke="url(#gHelixCover)" stroke-width="1.4" stroke-linecap="round" opacity="1"/>
+    <line x1="3" y1="23" x2="15" y2="23" stroke="url(#gHelixCover)" stroke-width="1.4" stroke-linecap="round" opacity="0.5"/>
+    <line x1="3" y1="29" x2="15" y2="29" stroke="url(#gHelixCover)" stroke-width="1.4" stroke-linecap="round" opacity="0.8"/>
+  </g>
+
+  <!-- ═══ Wordmark ARKADIN ═══ -->
+  <!-- ARK en sombre -->
+  <text x="182" y="210" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="88" letter-spacing="6" fill="#1e293b">ARK</text>
+  <!-- A en bleu -->
+  <text x="434" y="210" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="88" fill="#2563eb">A</text>
+  <!-- D en violet -->
+  <text x="494" y="210" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="88" fill="#8b5cf6">D</text>
+  <!-- I en sombre -->
+  <text x="557" y="210" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="88" fill="#1e293b">I</text>
+  <!-- N en bleu -->
+  <text x="585" y="210" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="88" fill="#2563eb">N</text>
+
+  <!-- Tagline sous le logo -->
+  <text x="182" y="248" font-family="Arial, sans-serif" font-weight="400" font-size="18" letter-spacing="5" fill="#94a3b8" text-transform="uppercase">PARTENAIRE RH SPÉCIALISÉ IT · MAROC</text>
+
+  <!-- ═══ Séparateur vertical ═══ -->
+  <line x1="760" y1="110" x2="760" y2="286" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- ═══ Bloc droite : valeurs / services ═══ -->
+  <!-- Service 1 -->
+  <g transform="translate(800, 120)">
+    <rect width="3" height="52" rx="1.5" fill="url(#gradMain)"/>
+    <text x="18" y="22" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#1e293b">Sous-traitance IT</text>
+    <text x="18" y="42" font-family="Arial, sans-serif" font-weight="400" font-size="13" fill="#64748b">Équipes dev, Cloud &amp; DevOps</text>
+  </g>
+
+  <!-- Service 2 -->
+  <g transform="translate(800, 192)">
+    <rect width="3" height="52" rx="1.5" fill="url(#gradMain)"/>
+    <text x="18" y="22" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#1e293b">Portage salarial IT</text>
+    <text x="18" y="42" font-family="Arial, sans-serif" font-weight="400" font-size="13" fill="#64748b">Consultants tech indépendants</text>
+  </g>
+
+  <!-- Service 3 -->
+  <g transform="translate(800, 264)">
+    <rect width="3" height="52" rx="1.5" fill="url(#gradMain)"/>
+    <text x="18" y="22" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#1e293b">Recrutement IT</text>
+    <text x="18" y="42" font-family="Arial, sans-serif" font-weight="400" font-size="13" fill="#64748b">Développeurs, Data, Architects</text>
+  </g>
+
+  <!-- ═══ Deuxième séparateur ═══ -->
+  <line x1="1100" y1="110" x2="1100" y2="286" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- ═══ Bloc contact ═══ -->
+  <text x="1140" y="175" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#94a3b8" letter-spacing="3">CONTACT</text>
+  <text x="1140" y="210" font-family="Arial, sans-serif" font-weight="600" font-size="17" fill="#1e293b">contact@arkadin.ma</text>
+  <text x="1140" y="238" font-family="Arial, sans-serif" font-weight="400" font-size="15" fill="#475569">+212 (0) 661 59 68 87</text>
+  <text x="1140" y="266" font-family="Arial, sans-serif" font-weight="400" font-size="15" fill="#475569">www.arkadin.ma</text>
+
+  <!-- Ligne décorative bas gradient -->
+  <rect x="0" y="390" width="1584" height="6" rx="0" fill="url(#gradMain)"/>
+</svg>
