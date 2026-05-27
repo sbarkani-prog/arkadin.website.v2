@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" fill="none">
+  <!-- O circle mark (style OmniShore) -->
+  <circle cx="37" cy="40" r="27" stroke="white" stroke-width="3.5"/>
+  <circle cx="37" cy="40" r="16" stroke="white" stroke-width="2" opacity="0.45"/>
+  <!-- mniShore wordmark -->
+  <text x="78" y="50" font-family="'Arial', 'Helvetica', sans-serif" font-size="27" font-weight="600" fill="white" letter-spacing="-0.4">mniShore</text>
+</svg>

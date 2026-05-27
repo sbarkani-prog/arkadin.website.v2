@@ -935,6 +935,98 @@ body {
 }
 
 /* ══════════════════════════════════════
+   CLIENTS / ILS NOUS ONT FAIT CONFIANCE
+══════════════════════════════════════ */
+.clients {
+  padding: 100px 0 80px;
+  background: var(--dark-3);
+}
+
+.clients-marquee {
+  position: relative;
+  overflow: hidden;
+  padding: 10px 0;
+  margin-top: 8px;
+  mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+}
+
+.clients-track {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: max-content;
+}
+
+.track-forward {
+  animation: clients-fwd 38s linear infinite;
+}
+
+.track-reverse {
+  animation: clients-rev 32s linear infinite;
+}
+
+.clients-marquee:hover .clients-track {
+  animation-play-state: paused;
+}
+
+@keyframes clients-fwd {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@keyframes clients-rev {
+  from { transform: translateX(-50%); }
+  to   { transform: translateX(0); }
+}
+
+.client-logo-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 30px;
+  min-width: 160px;
+  height: 80px;
+  flex-shrink: 0;
+  cursor: default;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.client-logo-card.dark-bg {
+  background: #1e293b;
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.client-logo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+.client-logo-card img {
+  max-height: 38px;
+  max-width: 130px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  filter: grayscale(1) opacity(0.55);
+  transition: filter var(--transition);
+  display: block;
+}
+
+.client-logo-card:hover img {
+  filter: grayscale(0) opacity(1);
+}
+
+/* Logos carrés ou plus grands (ex: RMA) */
+.client-logo-card.logo-lg img {
+  max-height: 72px;
+  max-width: 72px;
+}
+
+/* ══════════════════════════════════════
    CONTACT
 ══════════════════════════════════════ */
 .contact {
@@ -1238,6 +1330,17 @@ body {
 }
 
 @media (max-width: 768px) {
+  .client-logo-card {
+    min-width: 128px;
+    height: 64px;
+    padding: 14px 18px;
+  }
+  .client-logo-card img {
+    max-height: 30px;
+    max-width: 100px;
+  }
+  .clients { padding: 70px 0 50px; }
+
   .nav-links {
     display: none;
     position: fixed;

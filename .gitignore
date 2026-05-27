@@ -1,0 +1,5 @@
+WEB-INF/email.properties
+WEB-INF/lib/
+WEB-INF/classes/**/*.class
+build/
+*.war
